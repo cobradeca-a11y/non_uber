@@ -1,62 +1,27 @@
 [
   {
-    "cinema": "Cinesystem - Praça Rio Grande Shopping",
-    "filme": "O Nascimento De Cristo: Zero D.C",
-    "termino": "2026-12-08T20:45:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Noite Ainda Mais Infeliz",
-    "termino": "2026-12-08T20:50:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "O Nascimento De Cristo: Zero D.C",
-    "termino": "2026-12-08T20:55:00"
-  },
-  {
-    "cinema": "Cinesystem - Praça Rio Grande Shopping",
-    "filme": "Entrando Numa Grande Fria",
-    "termino": "2026-12-08T21:15:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-    "termino": "2026-12-08T22:11:00"
-  },
-  {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Verão Da Lata",
-    "termino": "2026-12-08T22:55:00"
-  },
-  {
-    "cinema": "Cinesystem - Praça Rio Grande Shopping",
-    "filme": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-    "termino": "2026-12-08T23:01:00"
+    "termino": "2026-12-09T22:55:00"
   },
   {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Entrando Numa Grande Fria",
-    "termino": "2026-12-08T23:05:00"
-  },
-  {
-    "cinema": "Cinesystem - Praça Rio Grande Shopping",
-    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-    "termino": "2026-12-08T23:09:00"
+    "termino": "2026-12-09T23:05:00"
   },
   {
     "cinema": "Cinesystem - Praça Rio Grande Shopping",
     "filme": "O Nascimento De Cristo: Zero D.C",
-    "termino": "2026-12-08T23:15:00"
+    "termino": "2026-12-09T23:15:00"
   },
   {
     "cinema": "Cinesystem - Praça Rio Grande Shopping",
     "filme": "Noite Ainda Mais Infeliz",
-    "termino": "2026-12-08T23:35:00"
+    "termino": "2026-12-09T23:35:00"
   },
   {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-    "termino": "2026-12-08T23:49:00"
+    "termino": "2026-12-09T23:49:00"
   }
 ]
