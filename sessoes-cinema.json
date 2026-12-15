@@ -1,77 +1,167 @@
 [
   {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:46:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:46:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:46:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:46:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:50:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:50:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Vingadores: Doutor Destino",
+    "termino": "2026-12-15T02:55:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+    "termino": "2026-12-15T14:43:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Loucos Amores Líquidos",
+    "termino": "2026-12-15T15:46:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Duna - Parte 3",
+    "termino": "2026-12-15T16:17:00"
+  },
+  {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Verão Da Lata",
-    "termino": "2026-12-14T16:20:00"
+    "termino": "2026-12-15T16:20:00"
   },
   {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Shrek (25º Aniversário)",
-    "termino": "2026-12-14T16:30:00"
+    "termino": "2026-12-15T16:30:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+    "termino": "2026-12-15T16:39:00"
   },
   {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
-    "termino": "2026-12-14T16:53:00"
+    "termino": "2026-12-15T16:53:00"
   },
   {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-    "termino": "2026-12-14T17:29:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Verão Da Lata",
-    "termino": "2026-12-14T18:15:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Shrek (25º Aniversário)",
-    "termino": "2026-12-14T18:30:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
     "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
-    "termino": "2026-12-14T19:13:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Verão Da Lata",
-    "termino": "2026-12-14T20:25:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-    "termino": "2026-12-14T20:39:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "O Nascimento De Cristo: Zero D.C",
-    "termino": "2026-12-14T20:55:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
-    "termino": "2026-12-14T22:21:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Noite Ainda Mais Infeliz",
-    "termino": "2026-12-14T22:50:00"
-  },
-  {
-    "cinema": "Cineflix - Partage Rio Grande",
-    "filme": "Verão Da Lata",
-    "termino": "2026-12-14T22:55:00"
+    "termino": "2026-12-15T17:13:00"
   },
   {
     "cinema": "Cinesystem - Praça Rio Grande Shopping",
     "filme": "O Nascimento De Cristo: Zero D.C",
-    "termino": "2026-12-14T23:30:00"
+    "termino": "2026-12-15T18:15:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Verão Da Lata",
+    "termino": "2026-12-15T18:15:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Shrek (25º Aniversário)",
+    "termino": "2026-12-15T18:30:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+    "termino": "2026-12-15T19:13:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Duna - Parte 3",
+    "termino": "2026-12-15T19:32:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Entrando Numa Grande Fria",
+    "termino": "2026-12-15T19:45:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+    "termino": "2026-12-15T19:54:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Duna - Parte 3",
+    "termino": "2026-12-15T20:07:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Shrek (25º Aniversário)",
+    "termino": "2026-12-15T20:30:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "O Nascimento De Cristo: Zero D.C",
+    "termino": "2026-12-15T20:55:00"
   },
   {
     "cinema": "Cineflix - Partage Rio Grande",
     "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-    "termino": "2026-12-14T23:49:00"
+    "termino": "2026-12-15T21:39:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Noite Ainda Mais Infeliz",
+    "termino": "2026-12-15T22:05:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Homem-Aranha: Um (Novo) Novo Dia (Versão Estendida)",
+    "termino": "2026-12-15T22:21:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Duna - Parte 3",
+    "termino": "2026-12-15T22:47:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Verão Da Lata",
+    "termino": "2026-12-15T22:55:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+    "termino": "2026-12-15T23:09:00"
+  },
+  {
+    "cinema": "Cinesystem - Praça Rio Grande Shopping",
+    "filme": "A Paixão De Cristo (Relançamento)",
+    "termino": "2026-12-15T23:13:00"
+  },
+  {
+    "cinema": "Cineflix - Partage Rio Grande",
+    "filme": "Duna - Parte 3",
+    "termino": "2026-12-15T23:27:00"
   }
 ]
